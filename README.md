@@ -4,10 +4,11 @@ Cybersecurity and AI security jobs open to new grads and early career hires, upd
 
 Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships).
 
-Last updated Dec 20, 2026.
+Last updated Dec 21, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
+| Defense Information Systems Agency | IT Cybersecurity Specialists – CES Recent Graduate | Fort Meade, MD | [Apply](https://infosecjobs.io/j/11dac0/gh) | Dec 21 |
 | Federal Energy Regulatory Commission | IT Cybersecurity Specialist \(Recent Grad\) | District of Columbia, DC | [Apply](https://infosecjobs.io/j/90029b/gh) | Dec 17 |
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |
 | Cambridge Consultants | Graduate Software Engineer – Defence \& Security \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/j/263576/gh) | Nov 21 |
