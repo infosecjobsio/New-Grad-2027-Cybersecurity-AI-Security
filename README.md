@@ -4,7 +4,7 @@ Cybersecurity and AI security jobs open to new grads and early career hires, upd
 
 Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships).
 
-Last updated Dec 21, 2026.
+Last updated Dec 22, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,5 @@ Last updated Dec 21, 2026.
 | Affirm | Internal Auditor I, Early Career | New York, NY | [Apply](https://infosecjobs.io/j/ed753a/gh) | Nov 20 |
 | Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/j/d67635/gh) | Nov 20 |
 | Anduril Industries | ~~2027 New Grad Information Security Engineer~~ | Costa Mesa, CA | Closed | Nov 20 |
-| SpaceX | ~~New Graduate Engineer, Software Security – '26/'27 \(Starlink\)~~ | Hawthorne, CA | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/new-grad.json.
