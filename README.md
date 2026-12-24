@@ -4,11 +4,10 @@ Cybersecurity and AI security jobs open to new grads and early career hires, upd
 
 Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships).
 
-Last updated Dec 23, 2026.
+Last updated Dec 24, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
-| Defense Information Systems Agency | IT Cybersecurity Specialists – CES Recent Graduate | Fort Meade, MD | [Apply](https://infosecjobs.io/j/11dac0/gh) | Dec 21 |
 | Federal Energy Regulatory Commission | IT Cybersecurity Specialist \(Recent Grad\) | District of Columbia, DC | [Apply](https://infosecjobs.io/j/90029b/gh) | Dec 17 |
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |
 | Cambridge Consultants | Graduate Software Engineer – Defence \& Security \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/j/263576/gh) | Nov 21 |
@@ -17,6 +16,6 @@ Last updated Dec 23, 2026.
 | SpaceX | New Graduate Engineer, Security Software \(Starshield\) | Washington, DC \+1 more | [Apply](https://infosecjobs.io/j/c1fece/gh) | Nov 20 |
 | Affirm | Internal Auditor I, Early Career | New York, NY | [Apply](https://infosecjobs.io/j/ed753a/gh) | Nov 20 |
 | Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/j/d67635/gh) | Nov 20 |
-| Anduril Industries | ~~2027 New Grad Information Security Engineer~~ | Costa Mesa, CA | Closed | Nov 20 |
+| Defense Information Systems Agency | ~~IT Cybersecurity Specialists – CES Recent Graduate~~ | Fort Meade, MD | Closed | Dec 21 |
 
 Built from the public list at https://infosecjobs.io/lists/new-grad.json.
